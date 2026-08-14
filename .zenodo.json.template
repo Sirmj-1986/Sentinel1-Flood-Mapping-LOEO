@@ -1,0 +1,22 @@
+{
+  "title": "Reproducibility workflow for multi-event Sentinel-1 flood mapping using adaptive Otsu thresholding and machine learning",
+  "description": "Code and reproducibility materials supporting the associated flood-mapping manuscript. Replace the placeholder creator information before deposit.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "REPLACE WITH: Surname, Given name",
+      "affiliation": "REPLACE WITH AFFILIATION"
+    }
+  ],
+  "keywords": [
+    "Sentinel-1",
+    "flood inundation",
+    "adaptive Otsu thresholding",
+    "LightGBM",
+    "leave-one-event-out",
+    "TreeSHAP",
+    "Nigeria"
+  ]
+}

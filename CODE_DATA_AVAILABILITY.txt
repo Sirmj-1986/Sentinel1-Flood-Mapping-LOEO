@@ -1,0 +1,13 @@
+CODE AND DATA AVAILABILITY WORDING
+
+PRE-DEPOSIT VERSION
+
+Code availability. A single reproducibility notebook containing the analytical workflow reported in this study has been prepared for public archiving. The code uses repository-relative paths and does not depend on the authors' Google Drive or private cloud-storage environment. The final repository DOI/URL will be inserted after deposit.
+
+Data availability. Sentinel-1 GRD, ALOS AW3D30, MERIT Hydro, and JRC Global Surface Water are available from their original data providers. Derived files required for numerical reproduction will be deposited with the public reproducibility archive where redistribution is permitted. Agency-supplied NEMA flooded-location coordinates are not redistributed unless permission is granted; the external-validation code and required file schema are provided in the repository.
+
+POST-DEPOSIT VERSION
+
+Code availability. The reproducibility workflow supporting this article is publicly archived at [INSERT REPOSITORY DOI/URL]. The repository contains a single notebook for predictor preparation, Leave-One-Event-Out partitioning, adaptive Otsu classification, ensemble-model evaluation, paired statistical inference, robustness analyses, and held-out TreeSHAP interpretation. The workflow uses repository-relative paths and does not depend on the authors' Google Drive or private cloud-storage environment.
+
+Data availability. Sentinel-1 GRD, ALOS AW3D30, MERIT Hydro, and JRC Global Surface Water remain available from their original providers. Derived reproducibility files are archived at [INSERT DATA DOI/URL, IF SEPARATE]. NEMA flooded-location coordinates are [PUBLICLY INCLUDED WITH PERMISSION / NOT REDISTRIBUTED BECAUSE OF PROVIDER RESTRICTIONS]. Where the coordinates cannot be redistributed, the repository provides the external-validation code and required input schema.

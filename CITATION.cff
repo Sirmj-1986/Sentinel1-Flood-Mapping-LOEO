@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and the archived software release."
+title: "Reproducibility workflow for multi-event Sentinel-1 flood mapping using adaptive Otsu thresholding and machine learning"
+type: software
+authors:
+  - name: "Authors of the associated manuscript"
+version: "1.0.0"
+date-released: "2026-08-13"
+license: MIT
+keywords:
+  - Sentinel-1
+  - flood inundation
+  - adaptive Otsu thresholding
+  - LightGBM
+  - leave-one-event-out
+  - TreeSHAP
+  - Nigeria

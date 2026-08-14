@@ -1,0 +1,10 @@
+{
+  "package_name": "sentinel1_flood_loeo_repository",
+  "notebook": "reproduce_flood_mapping_study.ipynb",
+  "code_cells": 14,
+  "markdown_cells": 14,
+  "syntax_audit": "passed",
+  "private_drive_path_scan": "passed",
+  "study_area_map_code": "excluded",
+  "deep_learning_code": "excluded"
+}
